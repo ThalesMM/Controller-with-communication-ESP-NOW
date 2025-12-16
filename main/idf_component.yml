@@ -1,0 +1,4 @@
+dependencies:
+  espressif/led_strip: ^2.4.1
+  espressif/mpu6050: ^1.2.0
+  espp/i2c: ^1.0.31
